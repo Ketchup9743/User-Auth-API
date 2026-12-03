@@ -51,6 +51,5 @@ print("######|                                                      |######")
 print("####################################################################")
 print()
 print()
-
 while loggedIn == False:
         HTTPLoginAttempt()
